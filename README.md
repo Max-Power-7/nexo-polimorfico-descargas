@@ -1,6 +1,6 @@
 # Nexo Polimórfico · Descargas
 
-Arma tu mazo y decide cuándo gastar energía para desplegar tropas, levantar defensas o lanzar hechizos. Derriba el Nexo rival o gana por estandartes cuando se acabe el tiempo. Prototipo contra la computadora.
+Arma tu mazo y decide cuándo gastar energía para desplegar tropas, levantar defensas o lanzar hechizos. Derriba el Nexo rival o gana por estandartes cuando se acabe el tiempo. Las nueve tropas estrenan arte, con el doble de detalle. Prototipo contra la computadora.
 
 **Descarga directa de la última versión:** https://github.com/Max-Power-7/nexo-polimorfico-descargas/releases/latest/download/NexoPolimorfico.exe
 
